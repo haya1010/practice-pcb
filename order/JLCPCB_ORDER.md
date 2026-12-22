@@ -7,7 +7,7 @@ Order taken from the JLCPCB order history on 2026-12-22.
 - Merchandise total: $135.75 / Shipping: $15.90 / Order total: $151.65
 - Shipping: UPS Worldwide Express Saver, status: Shipped
 
-Note: an earlier practice order also exists (2026-01-09, W2026010910236715, PCBA 2 pcs). The details below are for the 2026-01-25 order.
+Note: an earlier practice order also exists (2026-01-09, W2026010910236715, PCB 5 pcs + PCBA 2 pcs). Its board specifications and assembled parts (same 10 parts and designators per board) are identical to the 2026-01-25 order below, so the 2026-01-25 order appears to be a reorder of the same design; only the PCBA quantity (2 -> 5) and build time differ. The design/manufacturing files in this repository are dated 2026-01-08/09, matching the first order.
 
 ## PCB (PCB Prototype, order Y5-11380226A, 5 pcs, $2.00)
 
