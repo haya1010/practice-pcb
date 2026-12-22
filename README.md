@@ -11,11 +11,13 @@ KiCad practice PCB and its JLCPCB manufacturing / assembly data.
   - `practice-top_CPL.csv` — component placement (position / rotation)
   - `practice-top.csv`, `practice-top.pos` — raw KiCad position output
 - `design/` — original design data
-  - `practice.kicad_pcb` — PCB layout (KiCad)
+  - `practice.kicad_pcb` — PCB layout (KiCad, version as ordered)
+  - `practice.kicad_sch` — schematic
+  - `practice.kicad_pro`, `practice.kicad_prl` — KiCad project files
+  - `libraries/kusakabe_original.kicad_sym` — custom symbol library (the custom footprint library folder was empty)
   - `kicad_pos_to_csv.ipynb` — notebook used to convert KiCad position output to CPL CSV
 
 ## Notes
 
 - Design software: KiCad
-- The schematic (`.kicad_sch`) and project file were not found in the source folder, so they are not included yet.
 - JLCPCB order settings (board thickness, copper weight, surface finish, assembly options) are not included yet; they need to be taken from the JLCPCB order history.
