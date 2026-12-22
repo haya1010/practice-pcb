@@ -13,7 +13,8 @@ KiCad practice PCB and its JLCPCB manufacturing / assembly data.
 - `order/` — JLCPCB order settings and screenshots (2026-01-25 order)
 - `design/` — original design data
   - `practice.kicad_pcb` — PCB layout (KiCad, version as ordered)
-  - `practice.kicad_sch` — schematic
+  - `practice.kicad_sch` — schematic (8-channel version, as ordered)
+  - `practice-1ch.kicad_sch` — earlier 1-channel schematic, kept for reference
   - `practice.kicad_pro`, `practice.kicad_prl` — KiCad project files
   - `libraries/kusakabe_original.kicad_sym` — custom symbol library (the custom footprint library folder was empty)
   - `kicad_pos_to_csv.ipynb` — notebook used to convert KiCad position output to CPL CSV
