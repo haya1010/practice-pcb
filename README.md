@@ -10,6 +10,7 @@ KiCad practice PCB and its JLCPCB manufacturing / assembly data.
   - `practice-BOM.csv` — bill of materials with LCSC part numbers
   - `practice-top_CPL.csv` — component placement (position / rotation)
   - `practice-top.csv`, `practice-top.pos` — raw KiCad position output
+- `order/` — JLCPCB order settings and screenshots (2026-01-25 order)
 - `design/` — original design data
   - `practice.kicad_pcb` — PCB layout (KiCad, version as ordered)
   - `practice.kicad_sch` — schematic
@@ -20,4 +21,4 @@ KiCad practice PCB and its JLCPCB manufacturing / assembly data.
 ## Notes
 
 - Design software: KiCad
-- JLCPCB order settings (board thickness, copper weight, surface finish, assembly options) are not included yet; they need to be taken from the JLCPCB order history.
+- JLCPCB order settings for the 2026-01-25 order are in `order/JLCPCB_ORDER.md`, with screenshots of the detail tables.
